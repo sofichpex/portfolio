@@ -1,0 +1,66 @@
+/* =========================================================
+   ПЕРВЫЙ ЭКРАН: «портфолио» · имя · направления
+   ========================================================= */
+
+.hero {
+  min-height: calc(100svh - 72px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: clamp(24px, 4vw, 64px) var(--pad) clamp(28px, 4vw, 56px);
+}
+
+/* слово тянется на всю ширину — размер подгоняет js/main.js */
+.hero__word {
+  margin: 0;
+  font-weight: 600;
+  font-size: 16.6vw;
+  line-height: .8;
+  letter-spacing: -.07em;
+  white-space: nowrap;
+}
+.hero__word span { display: inline-block; }
+
+.hero__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-top: clamp(20px, 2.6vw, 40px);
+  padding-top: clamp(16px, 1.6vw, 24px);
+  border-top: 1px solid var(--ink);
+}
+
+.hero__name {
+  margin: 0 0 10px;
+  font-weight: 600;
+  font-size: clamp(22px, 2.2vw, 34px);
+  letter-spacing: -.03em;
+  line-height: 1;
+}
+
+.hero__dirs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+.hero__dirs li + li::before { content: '·'; margin: 0 .45em; color: var(--muted); }
+.hero__dirs a {
+  font-size: clamp(18px, 1.6vw, 24px);
+  letter-spacing: -.01em;
+  color: var(--muted);
+  transition: color .25s;
+}
+.hero__dirs a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+
+.hero__down {
+  flex: none;
+  display: grid; place-items: center;
+  width: clamp(56px, 5vw, 80px); aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--ink); color: var(--paper);
+  font-size: clamp(22px, 2vw, 30px);
+  transition: transform .4s var(--ease);
+}
+.hero__down:hover { transform: translateY(6px); }
+
+/* вертикальные экраны: не растягиваем на всю высоту */
+@media (orientation: portrait) {
+  .hero { min-height: 0; padding-top: clamp(64px, 18vw, 220px); }
+}

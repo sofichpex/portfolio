@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>София Шпакова — веб-дизайн и вёрстка</title>
+  <meta name="description" content="Портфолио Софии Шпаковой: дизайн сайтов, иллюстрация и вёрстка на HTML/CSS/JS.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=18">
+  <link rel="stylesheet" href="css/hero.css?v=18">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+</head>
+<body id="top">
+
+  <header class="bar">
+    <a href="index.html" class="bar__logo">софия шпакова</a>
+    <nav class="bar__nav">
+      <a href="#works">работы</a>
+      <a href="#about">обо мне</a>
+      <a href="#contacts">контакты</a>
+    </nav>
+    <a class="pill" href="https://t.me/sofichpex" target="_blank" rel="noopener">
+      написать <span class="pill__circle">↗</span>
+    </a>
+  </header>
+
+  <!-- ===== первый экран: портфолио ===== -->
+  <section class="hero">
+    <h1 class="hero__word"><span>портфолио</span></h1>
+    <div class="hero__bottom">
+      <div class="hero__who">
+        <p class="hero__name">софия шпакова</p>
+        <!-- направления: клик — к работам этого направления -->
+        <ul class="hero__dirs" id="heroDirs"></ul>
+      </div>
+      <a href="#works" class="hero__down" aria-label="к работам">↓</a>
+    </div>
+  </section>
+
+  <!-- ===== работы ===== -->
+  <section class="works" id="works">
+    <div class="works__head">
+      <h2 class="section-title">работы</h2>
+      <ul class="filters" id="filters"></ul>
+    </div>
+    <ol class="index" id="index"></ol>
+  </section>
+
+  <!-- окно-превью, которое ездит за курсором -->
+  <div class="preview" id="preview" aria-hidden="true">
+    <div class="preview__view"><img id="previewImg" alt=""></div>
+  </div>
+
+  <!-- ===== обо мне ===== -->
+  <section class="about" id="about">
+    <div class="about__inner">
+      <div>
+        <!-- фото по желанию: положи img/photo.jpg — появится само -->
+        <img class="about__photo" src="img/photo.jpg" alt="София Шпакова" onerror="this.remove()">
+        <h2 class="section-title">обо мне</h2>
+        <p class="about__lead">Я дизайнер, который не боится кода. Рисую макет, а потом сама превращаю его в живой сайт.</p>
+        <p class="about__sub">Ещё в колледже поняла, что больше всего мне нравится делать сайты. С детства рисую и собираю обложки и баннеры, теперь — интерфейсы. Диплом в ДГТУ — интерактивный путеводитель по университету с картой, которую я нарисовала сама.</p>
+      </div>
+      <ul class="skills">
+        <li><b>Figma</b><span>макеты, компоненты, адаптив</span></li>
+        <li><b>Photoshop</b><span>баннеры, обложки, ретушь</span></li>
+        <li><b>Illustrator</b><span>иллюстрации и векторные карты</span></li>
+        <li><b>Paint Tool SAI</b><span>рисую на планшете</span></li>
+        <li><b>HTML / CSS</b><span>адаптив, БЭМ, анимации</span></li>
+        <li><b>JavaScript</b><span>интерактив на нативном JS</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== контакты ===== -->
+  <footer class="contacts" id="contacts">
+    <div class="contacts__grid">
+      <div class="contacts__left">
+        <h2 class="section-title">давайте<br>поработаем</h2>
+        <a class="badge" href="https://t.me/sofichpex" target="_blank" rel="noopener" aria-label="написать в telegram">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="circlePath" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+            <text><textPath href="#circlePath">написать мне · написать мне · написать мне ·</textPath></text>
+          </svg>
+          <span class="badge__arrow">↗</span>
+        </a>
+      </div>
+      <ul class="contacts__list">
+        <li><a href="https://t.me/sofichpex" target="_blank" rel="noopener">telegram <span class="mono">@sofichpex ↗</span></a></li>
+        <li><a href="mailto:sofichpex@gmail.com">почта <span class="mono">sofichpex@gmail.com ↗</span></a></li>
+        <li><a href="https://www.behance.net/chpex" target="_blank" rel="noopener">behance <span class="mono">behance.net/chpex ↗</span></a></li>
+        <li><a href="https://hh.ru/resume/41df1397ff111d85e30039ed1f765259394b56" target="_blank" rel="noopener">резюме <span class="mono">hh.ru ↗</span></a></li>
+      </ul>
+    </div>
+
+    <p class="wordmark">софия шпакова</p>
+    <div class="foot">
+      <span class="mono">© 2026 София Шпакова</span>
+      <a class="pill" href="#top">наверх <span class="pill__circle">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="js/projects.js?v=18"></script>
+  <script src="js/main.js?v=18"></script>
+</body>
+</html>
